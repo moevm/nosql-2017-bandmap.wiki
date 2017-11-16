@@ -1,47 +1,47 @@
 ## Модуль статистик
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%205.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%205.png)
 
 ### 1. Отношение типов сущностей
 - Пользователь видит количественное отношение типов сущностей (музыканты, группы, магазины, репточки, студии) (круговая диаграмма)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%206.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%206.png)
 
 ### 2. Отношение по городам
 - Пользователь видит количественное отношение по городам (для определенных городов, количество профилей вблизи городов) (круговая диаграмма)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%207.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%207.png)
 
 ### 3. Топ 5 сущностей
 - Пользователь видит топ 5 сущностей (по информации добавленных в избранное профилей) (гистограмма)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%208.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%208.png)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%209.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%209.png)
 
 ### 4. Отношение по музыкальным инструментам
 - Пользователь видит количественное отношение по музыкальным инструментам (круговая диаграмма)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%2010.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%2010.png)
 
 ### 5. Отношение по полу музыкантов
 - Пользователь видит количественное отношение по полу музыкантов (круговая диаграмма)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%2011.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%2011.png)
 
 ### 6. Отношение по возрасту музыкантов
 - Пользователь видит количественное отношение по возрасту музыкантов (в промежутках, плюс графа не указано) (круговая диаграмма)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%2012.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%2012.png)
 
 ### 7. Отношение музыкантов играющих в группе к "одиночкам"
 - Пользователь видит количественное отношение музыкантов играющих в группе к "одиночкам" (круговая диаграмма)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%2013.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%2013.png)
 
 ### 8. Топ 4 музыкальных стилей
 - Пользователь видит топ 4 музыкальных стилей (гистограмма)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%2014.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%2014.png)
 
-![](https://github.com/moevm/nosql-2017-bandmap/blob/master/таблица%2015.png)
+![](https://github.com/moevm/nosql-2017-bandmap/blob/master/Wiki/таблица%2015.png)
